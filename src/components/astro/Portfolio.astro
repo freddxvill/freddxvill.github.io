@@ -4,6 +4,9 @@ import HeroBackground from "@/components/astro/HeroBackground.astro";
 import ProjectFlowDiagram from "@/components/astro/ProjectFlowDiagram.astro";
 import Check from "@/components/astro/ui/Check.astro";
 import VeryLongArrowRightDown from "@/components/astro/ui/VeryLongArrowRightDown.astro";
+import airlineIcon from "@phosphor-icons/core/assets/regular/airplane.svg?url";
+import telefericoIcon from "@phosphor-icons/core/assets/regular/cable-car.svg?url";
+import energyIcon from "@phosphor-icons/core/assets/regular/lightning.svg?url";
 import { portfolio, projects, type Language } from "@/data/portfolio";
 import "@/styles/portfolio.css";
 
@@ -12,8 +15,11 @@ const { lang } = Astro.props;
 const t = portfolio[lang];
 const isEs = lang === "es";
 const projectTotal = String(projects.length).padStart(2, "0");
-// Downloaded from the product websites so thumbnails do not depend on remote assets.
+// Bundled icons and downloaded product thumbnails keep images local.
 const projectIcons: Record<string, string> = {
+  "airline-segmentation": airlineIcon,
+  teleferico: telefericoIcon,
+  "energy-forecast": energyIcon,
   thinka: "/projects/thinka-icon.png", // https://thinka-ia.com/
   unative: "/projects/unative-icon.png", // https://landing-unative.vercel.app/
   syncromedia: "/projects/syncromedia-icon.png", // https://sincromed.com/

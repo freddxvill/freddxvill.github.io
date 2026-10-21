@@ -1,4 +1,7 @@
 ---
+import airplane from "@phosphor-icons/core/assets/regular/airplane.svg?raw";
+import cableCar from "@phosphor-icons/core/assets/regular/cable-car.svg?raw";
+import lightning from "@phosphor-icons/core/assets/regular/lightning.svg?raw";
 import book from "@phosphor-icons/core/assets/regular/book-open.svg?raw";
 import file from "@phosphor-icons/core/assets/regular/file-text.svg?raw";
 import brain from "@phosphor-icons/core/assets/regular/brain.svg?raw";
@@ -26,6 +29,9 @@ interface Props {
 const { slug, lang } = Astro.props;
 const flow = projectFlows[slug];
 const icons: Record<FlowIcon, string> = {
+	airplane,
+	cableCar,
+	lightning,
 	book,
 	file,
 	brain,

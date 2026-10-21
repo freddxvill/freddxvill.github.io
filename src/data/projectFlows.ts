@@ -1,6 +1,9 @@
 import type { Language } from "./portfolio";
 
 export type FlowIcon =
+	| "airplane"
+	| "cableCar"
+	| "lightning"
 	| "book"
 	| "file"
 	| "brain"
@@ -46,6 +49,135 @@ const node = (
 });
 
 export const projectFlows: Record<string, ProjectFlow> = {
+	"airline-segmentation": {
+		icon: "airplane",
+		title: copy("De los vuelos a los segmentos", "From flights to segments"),
+		inputs: [
+			node(
+				"users",
+				"Socios",
+				"Members",
+				"62.044 viajeros frecuentes",
+				"62,044 frequent flyers",
+			),
+			node(
+				"chart",
+				"Métricas LRFMC",
+				"LRFMC metrics",
+				"Actividad y valor del cliente",
+				"Customer activity and value",
+			),
+		],
+		core: node(
+			"brain",
+			"K-Means",
+			"K-Means",
+			"Transformación + escalado",
+			"Transformation + scaling",
+		),
+		outputs: [
+			node(
+				"users",
+				"Cinco segmentos",
+				"Five segments",
+				"Perfiles y estabilidad",
+				"Profiles and stability",
+			),
+			node(
+				"chart",
+				"Acciones",
+				"Actions",
+				"Retención y reactivación",
+				"Retention and reactivation",
+			),
+		],
+	},
+	teleferico: {
+		icon: "cableCar",
+		title: copy(
+			"De la accesibilidad a una nueva línea",
+			"From accessibility to a new line",
+		),
+		inputs: [
+			node(
+				"map",
+				"Red peatonal",
+				"Walking network",
+				"Calles y pendientes",
+				"Streets and slopes",
+			),
+			node("users", "Población", "Population", "Censo 2024", "2024 Census"),
+		],
+		core: node(
+			"map",
+			"DBSCAN + MCLP",
+			"DBSCAN + MCLP",
+			"Cobertura y optimización",
+			"Coverage and optimization",
+		),
+		outputs: [
+			node(
+				"map",
+				"Accesibilidad",
+				"Accessibility",
+				"Mapas de caminata real",
+				"Actual walking-time maps",
+			),
+			node(
+				"cableCar",
+				"Línea propuesta",
+				"Proposed line",
+				"7 estaciones · +95 mil personas",
+				"7 stations · +95,000 people",
+			),
+		],
+	},
+	"energy-forecast": {
+		icon: "lightning",
+		title: copy(
+			"De los datos al pronóstico diario",
+			"From data to a daily forecast",
+		),
+		inputs: [
+			node(
+				"database",
+				"Demanda CNDC",
+				"CNDC demand",
+				"SIN y 8 departamentos",
+				"National grid + 8 departments",
+			),
+			node(
+				"calendar",
+				"Clima y calendario",
+				"Weather and calendar",
+				"Variables para anticipar demanda",
+				"Demand forecasting features",
+			),
+		],
+		core: node(
+			"brain",
+			"LightGBM + TFT",
+			"LightGBM + TFT",
+			"Conformal + reconciliación",
+			"Conformal + reconciliation",
+		),
+		outputs: [
+			node(
+				"chart",
+				"Pronóstico",
+				"Forecast",
+				"Demanda e incertidumbre",
+				"Demand and uncertainty",
+			),
+			node(
+				"code",
+				"App Streamlit",
+				"Streamlit app",
+				"Actualización diaria en CI",
+				"Daily updates through CI",
+			),
+		],
+	},
 	thinka: {
 		icon: "book",
 		title: copy("De un tema a una clase", "From a topic to a lesson"),
