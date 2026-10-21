@@ -230,10 +230,10 @@ const diagrams = [
 		margin: 0;
 		width: 100%;
 		padding: clamp(1rem, 2.4vw, 1.75rem);
-		border: 1px solid #d5ddd5;
+		border: 1px solid var(--service-line);
 		border-radius: 1.25rem;
-		background: #edf1ec;
-		color: #283c35;
+		background: #2c3437;
+		color: var(--paper);
 	}
 	.flow-heading {
 		display: flex;
@@ -247,15 +247,15 @@ const diagrams = [
 		width: 3rem;
 		height: 3rem;
 		border-radius: 0.85rem;
-		background: #dce8dd;
-		color: #0f766e;
+		background: #31463b;
+		color: var(--hover-green);
 	}
 	.flow-app-icon :global(svg) {
 		width: 1.65rem;
 		height: 1.65rem;
 	}
 	.flow-caption {
-		color: #52665a;
+		color: var(--soft-ink);
 		font-size: 0.7rem;
 	}
 	.flow-heading p {
@@ -270,7 +270,7 @@ const diagrams = [
 		display: grid;
 		grid-template-columns: repeat(3, 1fr);
 		margin-top: 1.65rem;
-		color: #52665a;
+		color: var(--soft-ink);
 		text-align: center;
 		font-size: 0.62rem;
 		letter-spacing: 0.08em;
@@ -286,7 +286,7 @@ const diagrams = [
 		width: 100%;
 		height: 100%;
 		overflow: visible;
-		color: #0f766e;
+		color: var(--hover-green);
 		pointer-events: none;
 	}
 	.flow-links--mobile {
@@ -308,14 +308,14 @@ const diagrams = [
 		width: 27%;
 		min-height: 7rem;
 		padding: 0.75rem 0.5rem;
-		border: 1px solid #d5ddd5;
+		border: 1px solid var(--service-line);
 		border-radius: 0.8rem;
-		background: #f9faf7;
+		background: var(--forest);
 		text-align: center;
 	}
 	.flow-node-icon {
 		display: block;
-		color: #0f766e;
+		color: var(--hover-green);
 	}
 	.flow-node-icon :global(svg) {
 		display: block;
@@ -331,15 +331,15 @@ const diagrams = [
 	}
 	.flow-node-detail {
 		max-width: 18ch;
-		color: #52665a;
+		color: var(--soft-ink);
 		font-size: 0.7rem;
 		line-height: 1.4;
 		text-wrap: pretty;
 	}
 	.flow-node--core {
 		min-height: 8rem;
-		border-color: #88bda4;
-		background: #dce8dd;
+		border-color: var(--hover-green);
+		background: #31463b;
 	}
 	.flow-node--core .flow-node-icon :global(svg) {
 		width: 1.85rem;
