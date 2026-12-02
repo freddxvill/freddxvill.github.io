@@ -23,9 +23,9 @@ const projectIcons: Record<string, string> = {
   syncromedia: "/projects/syncromedia-icon.png", // https://sincromed.com/
 };
 const toolGroups = [
-  { items: ["Python", "pandas", "SQL", "Jupyter", "Plotly", "Sklearn", "Spark"], project: "retail" },
+  { items: ["Python", "pandas", "SQL", "Jupyter", "Plotly", "Sklearn", "Spark", "DBT", "Airflow", "Airbyte"], project: "retail" },
   { items: ["PyTorch", "Transformers", "MediaPipe", "LangGraph", "LLM APIs", "RAG", "MCP"], project: "lsb" },
-  { items: ["FastAPI", "Celery", "Streamlit", "Docker", "PostgreSQL", "GitHub Actions", "VPS deploy", "Vercel + Railway"], project: "thinka" },
+  { items: ["FastAPI", "Celery", "Streamlit", "Docker", "PostgreSQL", "GitHub Actions", "VPS deploy", "Vercel + Railway", "PowerBI"], project: "thinka" },
   { items: ["n8n", "ElevenLabs + Deepgram", "Gemini Live Voice API", "WhatsApp API", "Zernio", "Supabase / Postgres", "Claude Code + Python", "VPS (Docker)"], project: "wamigo" },
 ] as const;
 const site = import.meta.env.PUBLIC_SITE_URL?.replace(/\/$/, "");
