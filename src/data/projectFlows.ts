@@ -356,49 +356,6 @@ export const projectFlows: Record<string, ProjectFlow> = {
 			),
 		],
 	},
-	forex: {
-		icon: "chart",
-		title: copy("Del mercado al análisis", "From markets to insights"),
-		inputs: [
-			node(
-				"chart",
-				"Mercado",
-				"Markets",
-				"Datos de Alpha Vantage",
-				"Alpha Vantage data",
-			),
-			node(
-				"chat",
-				"Tu consulta",
-				"Your question",
-				"Precios e indicadores",
-				"Prices and indicators",
-			),
-		],
-		core: node(
-			"brain",
-			"Analista de IA",
-			"AI analyst",
-			"Gemini · OpenAI · Claude",
-			"Gemini · OpenAI · Claude",
-		),
-		outputs: [
-			node(
-				"chart",
-				"Gráficos",
-				"Charts",
-				"Dashboard en Streamlit",
-				"Streamlit dashboard",
-			),
-			node(
-				"text",
-				"Respuesta",
-				"Answer",
-				"Indicadores y sentimiento",
-				"Indicators and sentiment",
-			),
-		],
-	},
 	retail: {
 		icon: "map",
 		title: copy("De los datos a una comparación", "From data to a comparison"),
